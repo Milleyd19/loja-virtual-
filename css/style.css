@@ -1,0 +1,11 @@
+
+body{margin:0;font-family:Arial;}
+.banner{background:#000;height:300px;color:#fff;display:flex;justify-content:center;align-items:center;}
+.card-prod,.gal{background:#222;color:#fff;margin:10px;padding:20px;text-align:center;}
+footer{background:#000;color:#fff;text-align:center;padding:20px;margin-top:20px;}
+.login-box{width:300px;margin:100px auto;display:flex;flex-direction:column;gap:10px;}
+#btnLogin{padding:10px;background:#000;color:#fff;border:none;cursor:pointer;}
+@media(max-width:768px){
+.banner{height:200px;}
+.card-prod,.gal{margin:5px;}
+}
